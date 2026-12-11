@@ -9,10 +9,13 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
+      - uses: actions/checkout@v7
+      # setup-uv publishes no major tags any more (from v8): pin the exact release.
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
+          # v9 stopped pruning by default; keep pruning so the CUDA torch wheels aren't cached.
+          prune-cache: true
       # Linux resolves the CUDA build of torch from uv.lock; the tests run on the CPU.
       - run: uv sync --frozen
       - run: uv run ruff check src tests
