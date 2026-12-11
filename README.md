@@ -398,7 +398,7 @@ GitHub Actions runs the same three on every push.
 
 ## Credits
 
-- **Data:** [SoccerNet Game State Reconstruction](https://github.com/SoccerNet/sn-gamestate) (SN-GSR-2024). The broadcast footage belongs to its leagues and broadcasters; this repo and its demo show only short, compressed, annotated excerpts, for research and demonstration.
+- **Data:** [SoccerNet Game State Reconstruction](https://github.com/SoccerNet/sn-gamestate) (SN-GSR-2024), released under GPL-3.0 ([Somers et al., CVPR Workshops 2024](https://arxiv.org/abs/2404.11335)). The broadcast footage belongs to its leagues and broadcasters; this repo and its demo show only short, compressed, annotated excerpts, for research and demonstration, and those excerpts keep the dataset's terms.
 - **SAM 3.1** (Meta), used under the SAM License: masks, and the foundation model's tracks. The weights are not in this repo.
 - **RF-DETR** (Roboflow, Apache-2.0): the fine-tuned detector.
 - **Ultralytics** (AGPL-3.0): the pitch keypoint model, fine-tuned from Roboflow's `sports` weights, and YOLO26.

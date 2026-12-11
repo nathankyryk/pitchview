@@ -71,9 +71,10 @@ REPO = "https://github.com/nathankyryk/pitchview"
 # Shown under the app and in the Space's README. The SAM License asks that published results
 # acknowledge SAM; the clips' broadcast rights stay with the leagues and broadcasters.
 CREDITS = (
-    "**Credits.** Clips: SoccerNet Game State Reconstruction (SN-GSR-2024). The footage belongs to its "
-    "leagues and broadcasters and is shown in short, compressed, annotated excerpts for research and "
-    "demonstration. Models: SAM 3.1 (Meta, SAM License), RF-DETR (Roboflow, Apache-2.0), a pitch keypoint "
+    "**Credits.** Clips: SoccerNet Game State Reconstruction (SN-GSR-2024, GPL-3.0; Somers et al., CVPR "
+    "Workshops 2024). The footage belongs to its leagues and broadcasters and is shown in short, compressed, "
+    "annotated excerpts for research and demonstration; the clips keep their source's terms, not this "
+    "page's license. Models: SAM 3.1 (Meta, SAM License), RF-DETR (Roboflow, Apache-2.0), a pitch keypoint "
     "model fine-tuned from Roboflow's sports weights with Ultralytics (AGPL-3.0), PARSeq (Apache-2.0) and "
     "SigLIP (Google, Apache-2.0). Baseline: sn-gamestate (GPL-3.0), rescored with SoccerNet's sn-trackeval. "
     f"Code and full results: {REPO}"
@@ -98,6 +99,8 @@ on the pitch, frame by frame, scored on SoccerNet's Game State Reconstruction be
 
 This Space is one static page that plays pre-rendered test clips; it runs no model. Code, method and
 full results: {repo}
+
+The page's code is AGPL-3.0; the clips and models credited below keep their own licenses.
 
 {credits}
 """
